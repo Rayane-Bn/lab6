@@ -10,6 +10,7 @@ public class MatrixMathematics {
 	 */
 	private MatrixMathematics(){}
 	
+
 	/**
 	 * Determinant of a square matrix
 	 * The following function find the determinant in a recursively. 
@@ -17,7 +18,7 @@ public class MatrixMathematics {
 	 * @return
 	 * @throws NoSquareException
 	 */
-	
+
 	public static double determinant(Matrix matrix) throws NoSquareException {
 		int m = 0;
 		if (!matrix.isSquare())
